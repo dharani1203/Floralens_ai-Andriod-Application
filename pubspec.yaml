@@ -1,0 +1,65 @@
+name: floralens_ai
+description: FloraLens AI - Medicinal Plant & Disease Recognition App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Animation
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.2.1
+  smooth_page_indicator: ^1.1.0
+
+  # Image picking from camera / gallery
+  image_picker: ^1.1.2
+
+  # Image decoding and resizing for TFLite preprocessing
+  image: ^4.2.0
+
+  # TFLite inference - 0.12.0 works on Windows without any setup scripts
+  tflite_flutter: ^0.12.0
+
+  # Persistent local storage
+  shared_preferences: ^2.3.2
+
+  # Push notifications
+  flutter_local_notifications: ^17.2.3
+
+  # Email via Gmail SMTP
+  mailer: ^6.1.2
+
+  # HTTP for Groq AI chatbot
+  http: ^1.2.2
+
+  # Unique IDs for predictions
+  uuid: ^4.5.0
+
+  # Date / time formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/models/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo.png"
+  adaptive_icon_background: "#0D1F0D"
+  adaptive_icon_foreground: "assets/images/logo.png"
+  min_sdk_android: 21
